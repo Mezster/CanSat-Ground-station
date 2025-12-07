@@ -1,0 +1,20 @@
+# Ignore build outputs
+/GroundStation/bin/
+/GroundStation/obj/
+/GroundStation/.vs/
+
+/GroundStationTest/bin/
+/GroundStationTest/obj/
+/GroundStationTest/.vs/
+
+# Ignore test results
+/TestResoults/
+
+# Ignore packages
+/packages/
+
+# Ignore root-level Visual Studio folder
+/.vs/
+
+# Ignore specific file
+/test.csv

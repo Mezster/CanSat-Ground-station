@@ -1,0 +1,31 @@
+{
+    "OutputOptions":{
+        "OutputDir": "C://Alma",
+        "FileName": "test.csv",
+        "SeparetorCharacters": ";",
+        "OutPutFieldNames": true
+    },
+    "SerialOptions":{
+        "BaudRate": 0,
+        "Parity": 0,
+        "DataBits": 0,
+        "StopBits": "None",
+        "PortName": "COM1",
+        "Handshake": "None",
+        "ReadTimeout": 0
+    },
+    "FieldInfo":[
+        {
+            "FieldName": "Temperature",
+            "Type": "float",
+            "BitStartIndex": 0,
+            "Length": 8
+        },
+        {
+            "FieldName": "Pressure",
+            "Type": "float",
+            "BitStartIndex": 8,
+            "Length": 8
+        }
+    ]
+}
